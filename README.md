@@ -29,3 +29,4 @@ ghc -O2 day1_clean.hs && ./day1_clean
 | Day | Part 1 | Part 2 |
 |-----|--------|--------|
 | 1   | ⭐     | ⭐     |
+| 2   | ⭐     | ⭐     |
